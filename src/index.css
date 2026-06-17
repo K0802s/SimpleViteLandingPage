@@ -1,0 +1,53 @@
+:root {
+  --text: #111;
+  --text-h: #000;
+  --bg: #fff7e6;
+  --surface: #fff;
+  --panel: #fffef6;
+  --card: #fff9f0;
+  --border: #111111;
+  --accent: #ffb020;
+  --sans: Inter, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.2px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 100%;
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  color: var(--text-h);
+}
+
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+h2 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
